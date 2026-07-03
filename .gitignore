@@ -1,0 +1,17 @@
+# File konfigurasi sensitif (opsional, kalau nanti pakai password DB asli)
+# config/database.php
+
+# Foto hasil upload user, tidak perlu ikut di-push
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# File sementara / generator hash (JANGAN sampai ke-push, ada di sini biar aman)
+generate_hash.php
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Folder XAMPP/editor
+.vscode/
+*.log
